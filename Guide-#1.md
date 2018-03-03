@@ -1,4 +1,4 @@
-# Основы работы с GitHub
+# Как залить задание?
 ![Основы работы с GitHub](https://assets-cdn.github.com/images/modules/open_graph/github-octocat.png)
 * Установите приложение для работы с Git. (Далее будет использоваться  GitHub Desktop [GitHub Desktop](desktop.github.com))
 * Войдите в свой аккаунт GitHub File-Options-Sign in
